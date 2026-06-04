@@ -265,9 +265,9 @@ data = requests.get(url, timeout=10).json()
 print("QUERY =", query)
 print("TMDB =", data)
 
-    try:
+try:
         data = requests.get(url, timeout=10).json()
-    except:
+except:
         bot.send_message(message.chat.id, "Error")
         return
 
